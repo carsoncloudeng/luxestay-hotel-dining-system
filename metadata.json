@@ -1,0 +1,7 @@
+{
+  "name": "LuxeStay Hotel & Dining System",
+  "description": "A high-end hotel ordering and management platform featuring QR-based table ordering, integrated M-Pesa flow, waiter notifications, and a comprehensive admin dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
